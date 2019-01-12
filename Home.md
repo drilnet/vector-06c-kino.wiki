@@ -1,7 +1,7 @@
 ### Лицензия: Free.
 ![](https://github.com/drilnet/vector-06c-kino/blob/master/UA.png)
 
-Что содержит репозиторий:
+Что содержит репозиторий ([https://github.com/drilnet/vector-06c-kino](https://github.com/drilnet/vector-06c-kino)):
 
     Каталог: Disk Images 839            - Образы дисков Вектор-06Ц с фильмами (4-ре фильма).
     Каталог: Frames - Demidov S. Disk 1 - Готовые кадры.

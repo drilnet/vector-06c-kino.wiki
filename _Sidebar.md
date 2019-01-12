@@ -1,4 +1,4 @@
-# Ещё мои работы:
+# Ещё мои работы (Wiki):
 
 * [Blender 3D. Модель игральной кости.](https://github.com/drilnet/blender3d-dice2/wiki)
 

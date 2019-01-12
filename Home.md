@@ -3,7 +3,7 @@
 
 Что содержит репозиторий:
 
-    Каталог: Disk Images 839            - Образы дисков Вектор-06Ц с фильмами.
+    Каталог: Disk Images 839            - Образы дисков Вектор-06Ц с фильмами (4-ре фильма).
     Каталог: Frames - Demidov S. Disk 1 - Готовые кадры.
     Каталог: Frames - Demidov S. Disk 2 - Готовые кадры.
     Каталог: Frames - Rykov V           - Готовые кадры.
@@ -33,8 +33,5 @@
 
 ![](https://github.com/drilnet/vector-06c-kino/blob/master/GIF%20Animation/Kino.%20Gray.%20Rykov%20V.gif)
 <br>
-![](https://github.com/drilnet/vector-06c-kino/blob/master/GIF%20Animation/Kino.%20Gray.%20Tretyakov%20A.gif)
-<br>
-![](https://github.com/drilnet/vector-06c-kino/blob/master/GIF%20Animation/Kino.%20Gray.%20Demidov%20S.%201.gif)
 
 Удачного творчества!

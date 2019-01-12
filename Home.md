@@ -1,1 +1,29 @@
-abcdefg
+### Лицензия: Free.
+![](https://github.com/drilnet/vector-06c-kino/blob/master/UA.png)
+
+Что содержит репозиторий:
+
+   Каталог: Disk Images 839            - Образы дисков Вектор-06Ц с фильмами.
+   Каталог: Frames - Demidov S. Disk 1 - Готовые кадры.
+   Каталог: Frames - Demidov S. Disk 2 - Готовые кадры.
+   Каталог: Frames - Rykov V           - Готовые кадры.
+   Каталог: Frames - Tretyakov A       - Готовые кадры.
+   Каталог: GIF Animation              - Здесь готовая анимация.
+   Каталог: Vector-06C                 - CINEMA с исходниками.
+
+   160x128_Gray.bmp     - Заголовка bmp файла берётся отсюда.
+   160x128_Gray.bmp.hex - Заголовок в Hex (в шестнадцатеричной системе счисления).
+
+   Скрипты которые конвертируют фильмы:
+      ConvertKino839.Demidov.S.Disk.1.pl
+      ConvertKino839.Demidov.S.Disk.2.pl
+      ConvertKino839.Rykov.V.pl
+      ConvertKino839.Tretyakov.A.pl
+
+   File160x128Graybmp2Hex.pl = Этот скрипт используется для получения заголовка из bmp файла.
+   MergedImages(Gray).pl     - Этот скрипт для объединения двух изображений.
+
+   Readme.RUS.1251.txt - Краткое описание в кодировке cp1251 (кодировка Windows).
+   Readme.RUS.UTF8.txt - Краткое описание в кодировке UTF-8.
+
+Все скрипты (*.pl) в кодировке UTF-8.

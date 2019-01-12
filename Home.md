@@ -41,6 +41,10 @@
 <br>
 [Демидов Станислав (видео 2)](https://github.com/drilnet/vector-06c-kino/blob/master/GIF%20Animation/Kino.%20Gray.%20Demidov%20S.%202.gif)
 
+**Ой**! Мне не совсем понятно что это за анимация!
+<br>
+**Ой**! Посмотрите [это](https://github.com/drilnet/vector-06c-kino)!
+
 Что не было упомянуто!
 
 **Размер гибкого диска Вектор-06Ц:**

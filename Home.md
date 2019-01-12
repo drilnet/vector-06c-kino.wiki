@@ -29,7 +29,7 @@
 
 Все скрипты (*.**pl**) в кодировке **UTF-8**.
 
-Здорово:
+Я когда "дрыкнул" эти фильмы - я получил удовольствие! Здорово!
 
 ![](https://github.com/drilnet/vector-06c-kino/blob/master/GIF%20Animation/Kino.%20Gray.%20Rykov%20V.gif)
 

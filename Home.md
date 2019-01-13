@@ -1,5 +1,7 @@
 ### Ожившая анимация. Вектор-06Ц.
 
+Лицензия: **Free**.
+
 ![](https://github.com/drilnet/vector-06c-kino/blob/master/UA.png)
 
 Что не было упомянуто здесь: [https://github.com/drilnet/vector-06c-kino](https://github.com/drilnet/vector-06c-kino)
@@ -49,3 +51,5 @@
 **Ой**! Посмотрите [здесь](https://github.com/drilnet/vector-06c-kino)!
 
 **Удачного творчества!**
+
+(**C**) Демидов С.В.

@@ -1,7 +1,9 @@
 ### Лицензия: Free.
 ![](https://github.com/drilnet/vector-06c-kino/blob/master/UA.png)
 
-Я когда "дрыкнул" (извините за слово дрыкнул) эти фильмы - я получил удовольствие! Здорово!
+Я когда "дрыкнул" (извините за слово дрыкнул) эти фильмы - я получил удовольствие!
+<br>
+Здорово!
 
 ![](https://github.com/drilnet/vector-06c-kino/blob/master/GIF%20Animation/Kino.%20Gray.%20Rykov%20V.gif)
 

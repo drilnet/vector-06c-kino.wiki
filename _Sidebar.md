@@ -5,3 +5,5 @@
 * [Blender 3D. Модель мотора.](https://github.com/drilnet/blender3d-motor/wiki)
 
 * [Подписываем цифровые фотографии.](https://github.com/drilnet/programming-perl-signature-images/wiki)
+
+* [Вектор-06Ц. Конвертер графических файлов SPR в BMP.](https://github.com/drilnet/vector-06c-spr2bmp/wiki)

@@ -18,7 +18,7 @@
 <br>
 **Репозиторий:** [Blender 3D. Disabled Person (анимированная иконка)](https://github.com/drilnet/blender3d-disabled-person)
 <br>
-**Репозиторий:** [Скрипт который подписывает цифровые фотографии](https://github.com/drilnet/programming-perl-signature-images)
+**Репозиторий:** [Скрипт, который подписывает цифровые фотографии](https://github.com/drilnet/programming-perl-signature-images)
 
 
 **Репозиторий:** [Вектор-06Ц. Ожившее кино](https://github.com/drilnet/vector-06c-kino)
